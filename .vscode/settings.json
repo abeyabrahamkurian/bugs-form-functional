@@ -1,0 +1,8 @@
+{
+  "cucumber.features": [
+    "tests/UI_Tests/features/**/*.feature"
+  ],
+  "cucumber.glue": [
+    "tests/src/core/step-definitions/**/*.ts"
+  ]
+}
